@@ -2,7 +2,7 @@
 
 Welcome to the repository of my personal portfolio website. This project serves as my digital resume and a centralized hub for my software engineering projects, with a core focus on **Data Engineering**, **Machine Learning**, and **Statistical Modelling**.
 
-🌐 **Live Site:** [selimutkusonmez.github.io](https://selimutkusonmez.github.io)
+🌐 **Live Site:** [www.selimutkusonmez.com](https://selimutkusonmez.com)
 
 ## 🛠️ Built With
 
